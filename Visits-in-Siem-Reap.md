@@ -12,5 +12,6 @@ Visit to Angkor
 -return late afternoon: work session 
 ### May 19  
 - morning: visit to Angkor Conservation hangars, home to numerous inscriptions
-- afternoon/evening: presentations by Jean-Baptiste Chevance and Damian Evans, ERC Advanced Grant research fellow: Preliminary observations about toponyms in the Khmer corpus and relationship to features detectable by LIDAR 
+- afternoon/evening: presentations by Jean-Baptiste Chevance and Damian Evans, ERC Advanced Grant research fellow: Preliminary observations about toponyms in the Khmer corpus and relationship to features detectable by LIDAR  
+ 
 **Reading** : [Le Monde](http://vw2016.postach.io/post/au-mont-kulen-une-cite-sort-de-la-jungle-cambodgienne), January 2016, reportage by Florence Evin
