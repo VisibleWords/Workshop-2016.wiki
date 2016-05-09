@@ -1,2 +1,0 @@
-- morning: visit to Wat Prei Veng: pagoda with three old inscriptions just south of Phnom Penh
-- Arlo departs in the evening
