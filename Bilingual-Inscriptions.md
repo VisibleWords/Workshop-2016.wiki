@@ -1,5 +1,5 @@
-## Markup of Bilingual Inscriptions
+### Markup of Bilingual Inscriptions
 
 
-## Aligned translations ? 
+### Aligned translations ? 
 
