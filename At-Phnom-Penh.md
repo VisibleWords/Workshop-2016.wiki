@@ -1,6 +1,6 @@
-### May 22
-
 ### May 23
+* morning: visit to National Museum with hands on introduction to estampage making for part of the group; the rest visits Museum collections (stelae, bronzes, etc.)
+* afternoon: working session
 
 ### May 24
 
