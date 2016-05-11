@@ -6,4 +6,6 @@
 
 [Timeline JS](http://timeline.knightlab.com)
 
+[Mapbox](https://www.mapbox.com/help/)
+
 
