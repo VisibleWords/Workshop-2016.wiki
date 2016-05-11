@@ -5,6 +5,7 @@ Welcome to the Workshop 2016 wiki!
 -Zotero Group Library
 
 ### Tools
-[Storytelling Tools](http://knightlab.northwestern.edu)
+* Timeline & Story Map JS [Storytelling Tools](http://knightlab.northwestern.edu)
+
 
 
