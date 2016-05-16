@@ -7,7 +7,7 @@
         <h1>Specific Objectives and Deliverables</h1>
         <p>By the end of the workshop:</p>
         <ul>
-            <li>Prepare a timeline with <a href="https://storymap.knightlab.com/" target="blank">StoryMap.js</li>
+            <li>Prepare a timeline with <a href="https://timeline.knightlab.com/" target="blank">TimelineJS and a travelogue of our workshop with <a href="https://storymap.knightlab.com/" target="blank">StoryMap.js</li>
             <li>Work on a shared taxonomy for inscriptions</li>
             <li>Provide examples of comparable Greek/Latin inscriptions with Cambodian inscriptions</li>
             <li>Compile a Flickr repository of pictures of inscriptions seen on this trip, provide metadata, links, tags</li>
