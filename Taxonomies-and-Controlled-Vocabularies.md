@@ -9,7 +9,8 @@
 
 ## Thesaurus
 
-[Getty Vocabularies](http://www.getty.edu/research/tools/vocabularies/)
+[Getty Vocabularies](http://www.getty.edu/research/tools/vocabularies/)  
+The Getty vocabularies contain structured terminology for art, architecture, decorative arts, archival materials, visual surrogates, conservation, and bibliographic materials. Compliant with international standards, they provide authoritative information for catalogers, researchers, and data providers. The vocabularies grow through contributions. In the new linked, open environments, they provide a powerful conduit for research and discovery for digital art history. 
 
 [Eagle Vocabularies](http://www.eagle-network.eu/resources/vocabularies/) 
 * MATERIAL
@@ -26,3 +27,7 @@ stable identifiers for each term
 relations between terms
 possibility of direct access, use and reuse from any third party or user.
 All these vocabularies are aligned to the DAI vocabularies and to Getty ATT wherever possible.
+
+
+### See also
+[Vocabularies for Classicists](https://wiki.digitalclassicist.org/Vocabularies_for_classicists)
