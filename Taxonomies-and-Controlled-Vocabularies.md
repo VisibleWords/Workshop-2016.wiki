@@ -3,9 +3,11 @@
 
 ## Conceptual Model References 
 
-[CIDOC CRM ](http://www.cidoc-crm.org/cidoc_core_graphical_representation/graphical_representation.html)
+**[CIDOC CRM ]**(http://www.cidoc-crm.org/cidoc_core_graphical_representation/graphical_representation.html) : The CIDOC Conceptual Reference Model (CRM) provides definitions and a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation.  
+The CIDOC CRM is intended to promote a shared understanding of cultural heritage information by providing a common and extensible semantic framework that any cultural heritage information can be mapped to. It is intended to be a common language for domain experts and implementers to formulate requirements for information systems and to serve as a guide for good practice of conceptual modelling. In this way, it can provide the "semantic glue" needed to mediate between different sources of cultural heritage information, such as that published by museums, libraries and archives.
 
-[Iconclass](http://www.iconclass.nl/home) : Iconclass is a classification system designed for art and iconography. It is the most widely accepted scientific tool for the description and retrieval of subjects represented in images (works of art, book illustrations, reproductions, photographs, etc.) and is used by museums and art institutions around the world.
+
+**[Iconclass]**(http://www.iconclass.nl/home) : Iconclass is a classification system designed for art and iconography. It is the most widely accepted scientific tool for the description and retrieval of subjects represented in images (works of art, book illustrations, reproductions, photographs, etc.) and is used by museums and art institutions around the world.
 
 ## Thesaurus
 
