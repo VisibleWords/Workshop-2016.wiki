@@ -6,6 +6,7 @@
 
 [Timeline JS](http://timeline.knightlab.com)
 
-<a href:"https://www.mapbox.com/help/" target:"blank">Mapbox</a>
+[Mapbox](https://www.mapbox.com/help/)
+
 
 
