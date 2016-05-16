@@ -32,5 +32,6 @@ All these vocabularies are aligned to the DAI vocabularies and to Getty ATT wher
 
 
 ### See also
-[Vocabularies for Classicists](https://wiki.digitalclassicist.org/Vocabularies_for_classicists)
+[Vocabularies for Classicists](https://wiki.digitalclassicist.org/Vocabularies_for_classicists)  
+
 [Interopérabilité des données](http://doc.biblissima-condorcet.fr/interoperabilite-des-donnees): Documentation du projet Biblissima relative à l'harmonisation et à la mise en relation des données selon les standards du Web sémantique (bases de données et éditions électroniques de textes) : introduction au principe de l'ontologie et des thésaurus présentés en français.
