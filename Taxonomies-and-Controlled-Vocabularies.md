@@ -18,7 +18,7 @@
 * OBJECT TYPE
 * DECORATION
 * DATING CRITERIA
-* STATE OF PRESERVATION
+* STATE OF PRESERVATION  
 Provides a set of authority list and controlled vocabularies for the contents of some of the descriptive fields in the EAGLE Metadata Model. 
 They contain and align or relate to each other all the terms in use in the EAGLE BPN and a number of translations provided by the EpiDoc consortium and other partners of the project.
 This vocabularies do not aim at being the “list of lists” neither at gathering concepts. The process through which these have been initially put together is that of bringing together terminologies used by curators of digital editions of inscriptions and put them in a format which would enable
