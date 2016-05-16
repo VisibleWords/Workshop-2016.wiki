@@ -30,6 +30,9 @@ relations between terms
 possibility of direct access, use and reuse from any third party or user.
 All these vocabularies are aligned to the DAI vocabularies and to Getty ATT wherever possible.
 
+### Gestionnaire de Thesaurus 
+[Open Theso](http://www.frantiq.fr/thesaurus-pactols/logiciels-opentheso) : gestionnaire de thésaurus multilingue, multithésaurus.
+
 
 ### See also
 [Vocabularies for Classicists](https://wiki.digitalclassicist.org/Vocabularies_for_classicists)  
