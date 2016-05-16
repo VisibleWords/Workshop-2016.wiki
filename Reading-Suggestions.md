@@ -1,6 +1,5 @@
- 
+**All references and some .pdf in the Zotero Group Library**
 [Link to the Group Library](https://www.zotero.org/groups/visible_words_2016_group_library)
-
 
 ### About Sanskrit language and relevant writing systems
 -	chapters 3 (Salomon) and 4 (Cardona) in Jain & Cardona 2003 (no pdf available, but see <https://books.google.fr/books?id=iUHfBQAAQBAJ&hl=fr>)
