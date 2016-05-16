@@ -11,4 +11,5 @@
             <li>Work on a shared taxonomy for inscriptions</li>
             <li>Provide examples of comparable Greek/Latin inscriptions with Cambodian inscriptions</li>
             <li>Compile a Flickr repository of pictures of inscriptions seen on this trip, provide metadata, links, tags</li>
+            <li>Write an every day blog reporting about every day visits and work </li>
         </ul>
