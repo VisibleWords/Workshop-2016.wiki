@@ -9,7 +9,8 @@ Visit to Angkor
 
 ### May 18
 - morning: visit to Angkor Conservation hangars, home to numerous inscriptions
-- afternoon: work session 
+- afternoon: work session  
+
 ### May 19  
 - morning (early departure): visit to Koh Ker and inspection of inscriptions comprising « interminables listes »  
 - afternoon/evening: presentations by Jean-Baptiste Chevance and Damian Evans, ERC Advanced Grant research fellow: Preliminary observations about toponyms in the Khmer corpus and relationship to features detectable by LIDAR  
