@@ -9,5 +9,5 @@
 ### Tools and Resources
 * Timeline & Story Map JS [Storytelling Tools](http://knightlab.northwestern.edu)
 * [Flickr Group](https://www.flickr.com/groups/vw_cambodia_2016/)
-* -Zotero Group Library [Visible Words Workshop 2016](https://www.zotero.org/groups/446961)
+* Zotero Group Library [Visible Words Workshop 2016](https://www.zotero.org/groups/446961)
 
