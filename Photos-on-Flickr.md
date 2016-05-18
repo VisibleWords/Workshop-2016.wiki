@@ -8,7 +8,7 @@ why to use Flick ?
 * find key words to describe this group photo Library
 
 ### upload photos
-* Lear what and how to upload https://www.flickr.com/groups/vw_cambodia_2016/pool/add/ 
+* What and how to upload https://www.flickr.com/groups/vw_cambodia_2016/pool/add/ 
 
 ### tag the photos
 * 
