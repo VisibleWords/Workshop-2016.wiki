@@ -13,6 +13,6 @@ Visit to Angkor
 
 ### May 19  
 - morning (early departure): visit to Koh Ker and inspection of inscriptions comprising « interminables listes »  
-- afternoon/evening: presentations by Jean-Baptiste Chevance and Damian Evans, ERC Advanced Grant research fellow: Preliminary observations about toponyms in the Khmer corpus and relationship to features detectable by LIDAR  
+- afternoon/evening: presentations by Damian Evans : Preliminary observations about toponyms in the Khmer corpus and relationship to features detectable by LIDAR  
  
 **Reading** : [Le Monde](http://vw2016.postach.io/post/au-mont-kulen-une-cite-sort-de-la-jungle-cambodgienne), January 2016, reportage by Florence Evin
